@@ -1,0 +1,20 @@
+{
+  "aciklama": "İşçi Puantaj uygulaması bu dosyayı okur. Her yıl yeni yılı ekleyin: brüt asgari ücret, ÜCRET gelirleri için vergi dilimlerinin üst sınırları ve oranlar (%). Eski yılları silmeyin.",
+  "guncelleme": "2026-12-31",
+  "yillar": {
+    "2026": {
+      "asgariUcretBrut": 33030,
+      "vergiDilimleri": [190000, 400000, 1500000, 5300000],
+      "vergiOranlari": [15, 20, 27, 35, 40],
+      "sgkTavanKat": 9,
+      "kaynak": "332 seri no'lu Gelir Vergisi Genel Tebliği, Resmî Gazete 31.12.2025 (5. mükerrer)"
+    },
+    "2027": {
+      "asgariUcretBrut": 42966,
+      "vergiDilimleri": [240000, 500000, 1900000, 6700000],
+      "vergiOranlari": [15, 20, 27, 35, 40],
+      "sgkTavanKat": 9,
+      "kaynak": "337 seri no'lu Gelir Vergisi Genel Tebliği, Resmî Gazete 31.12.2026 (5. mükerrer)"
+    }
+  }
+}
